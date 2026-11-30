@@ -6,15 +6,22 @@
 
 h1 {
     color: #113c23;
+    padding-bottom: 10px;
+
 }
 
 h2 {
     color: #286642;
+    padding-bottom: 5px;
+}
+ 
+p, h3 {
+    color: #113c23;
 }
 
 body {
     background-color: #d3e6bd;
-    margin: 50px;
+    margin: 40px;
     
 }
 
@@ -27,4 +34,16 @@ img {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     gap: 20px;
+}
+
+.delete-btn {
+    margin: 3px;
+   
+}
+
+.londrina-sketch-regular {
+  font-family: "Londrina Sketch", sans-serif;
+  font-weight: 1000;
+  font-style: normal;
+  font-size: 400%;
 }

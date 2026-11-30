@@ -5,10 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>my website</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Londrina+Sketch&display=swap');
+    </style>
 </head>
 <body>
     <h4>click <a href="/upload">here</a> to upload artworks</h4>
-    <h1>{{ message }}</h1>
+    <h1 class="londrina-sketch-regular">{{ message }}</h1>
 
    
     <div class="grid">
@@ -20,7 +23,7 @@
                     alt = "uploaded art">
                 <p>{{ artwork.description }}</p>
                 <form action="{{ url_for('delete', artwork_id=artwork.id) }}" method="POST">
-                    <button type="submit">Delete</button>
+                    <button type="submit" class="delete-btn">Delete</button>
                 </form>
             </div>
         {% endfor %}

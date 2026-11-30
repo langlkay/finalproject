@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>upload</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Londrina+Sketch&display=swap');
+    </style>
 </head>
 <body>
-    <h2>{{ message }}</h2>
+    <h2 class="londrina-sketch-regular">{{ message }}</h2>
     <form action="/upload" method="POST" enctype="multipart/form-data">
-        <div>
+        <div class="file-input">
             <label for="artwork-image">Artwork:</label>
             <input type="file" id="artwork-image" name ="artwork-image" accept="image/*" required>
         </div>
