@@ -3,3 +3,28 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+h1 {
+    color: #113c23;
+}
+
+h2 {
+    color: #286642;
+}
+
+body {
+    background-color: #d3e6bd;
+    margin: 50px;
+    
+}
+
+img {
+    max-width: 40%;
+    min-width: 200px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}

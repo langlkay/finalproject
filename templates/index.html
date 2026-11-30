@@ -7,20 +7,25 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
+    <h4>click <a href="/upload">here</a> to upload artworks</h4>
     <h1>{{ message }}</h1>
 
-    {% if artwork %}
+   
+    <div class="grid">
         {% for artwork in artworks %}
             <div>
                 <h2>{{ artwork.title }}</h2>
-                <h2>{{ artwork.medium }}</h2>
+                <h3>{{ artwork.medium }}</h3>
                 <img src="{{ url_for('static', filename='uploadedArt/' + artwork.photo) }}"
                     alt = "uploaded art">
+                <p>{{ artwork.description }}</p>
+                <form action="{{ url_for('delete', artwork_id=artwork.id) }}" method="POST">
+                    <button type="submit">Delete</button>
+                </form>
             </div>
         {% endfor %}
-    {% endif %}
+    </div>
 
-    <h4>click <a href="/upload">here</a> to upload artworks</h4>
 
 </body>
 </html>
